@@ -21,7 +21,7 @@ This rank is generally a catch-all for those who want to play on the Minecraft s
 
 ## Clan Ranks
 
-### [AG] (Avant Garde),[TT] (Horde),[PAX] (PAX) etc.
+**[AG] (Avant Garde),[TT] (Horde),[PAX] (PAX) etc.**
 
 There are several popular clans in Chivarly2, so this rank is just a way of showing which clan you are a part of.
 
